@@ -1,0 +1,29 @@
+/Users/terryjago/Downloads/skinandboneandname/production/scripts/build_production_blockout.py:426: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+FBX version: 7700
+Info: Saved as "SkinAndBoneAndName_production.blend"
+{'saved': '/Users/terryjago/Downloads/skinandboneandname/production/SkinAndBoneAndName_production.blend', 'frames': [1, 10687], 'actions': 22, 'objects': 129, 'collections': 14, 'audio': '/Users/terryjago/Downloads/skinandboneandname/이름으로 불러줘 (Skin and Bone and Name).mp3'}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+
+Blender quit

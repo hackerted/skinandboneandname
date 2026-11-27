@@ -1,0 +1,69 @@
+VSE-IO features unavailable: 'opentimelineio' is missing
+00:01.069  blend            | Read blend: "/Users/terryjago/Downloads/skinandboneandname/production/SkinAndBoneAndName_production.blend"
+00:01.409  render           | Rendering single frame
+00:01.410  render           | Rendering frame 1
+00:01.410  render           | Start rendering: MV_Production, ViewLayer
+00:01.410  render           | Engine: EEVEE
+00:02.218  render           | Fra: 1 | Rendering 1 / 64 samples
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+00:02.470  render           | Fra: 1 | Rendering 25 / 64 samples
+00:02.675  render           | Fra: 1 | Rendering 50 / 64 samples
+00:02.786  render           | Fra: 1 | Rendering 64 / 64 samples
+00:02.882  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/frame_0001.png'
+00:02.882  render           | Time: 00:01.47 (Saving: 00:00.07)
+00:02.899  render           | Rendering single frame
+00:02.902  render           | Rendering frame 4081
+00:02.903  render           | Start rendering: MV_Production, ViewLayer
+00:02.903  render           | Engine: EEVEE
+00:03.156  render           | Fra: 4081 | Rendering 1 / 64 samples
+00:03.422  render           | Fra: 4081 | Rendering 25 / 64 samples
+00:03.682  render           | Fra: 4081 | Rendering 50 / 64 samples
+00:03.840  render           | Fra: 4081 | Rendering 64 / 64 samples
+00:03.888  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/frame_4081.png'
+00:03.888  render           | Time: 00:00.98 (Saving: 00:00.03)
+00:03.898  render           | Rendering single frame
+00:03.899  render           | Rendering frame 6031
+00:03.899  render           | Start rendering: MV_Production, ViewLayer
+00:03.899  render           | Engine: EEVEE
+00:04.345  render           | Fra: 6031 | Rendering 1 / 64 samples
+00:04.502  render           | Fra: 6031 | Rendering 25 / 64 samples
+00:04.677  render           | Fra: 6031 | Rendering 50 / 64 samples
+00:04.772  render           | Fra: 6031 | Rendering 64 / 64 samples
+00:04.807  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/frame_6031.png'
+00:04.807  render           | Time: 00:00.90 (Saving: 00:00.02)
+00:04.816  render           | Rendering single frame
+00:04.816  render           | Rendering frame 7801
+00:04.816  render           | Start rendering: MV_Production, ViewLayer
+00:04.816  render           | Engine: EEVEE
+00:04.959  render           | Fra: 7801 | Rendering 1 / 64 samples
+00:05.139  render           | Fra: 7801 | Rendering 25 / 64 samples
+00:05.320  render           | Fra: 7801 | Rendering 50 / 64 samples
+00:05.429  render           | Fra: 7801 | Rendering 64 / 64 samples
+00:05.473  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/frame_7801.png'
+00:05.473  render           | Time: 00:00.65 (Saving: 00:00.03)
+00:05.476  render           | Rendering single frame
+00:05.477  render           | Rendering frame 10501
+00:05.477  render           | Start rendering: MV_Production, ViewLayer
+00:05.477  render           | Engine: EEVEE
+00:05.605  render           | Fra: 10501 | Rendering 1 / 64 samples
+00:05.849  render           | Fra: 10501 | Rendering 25 / 64 samples
+00:06.049  render           | Fra: 10501 | Rendering 50 / 64 samples
+00:06.152  render           | Fra: 10501 | Rendering 64 / 64 samples
+00:06.185  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/frame_10501.png'
+00:06.185  render           | Time: 00:00.70 (Saving: 00:00.02)
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+Registering Tree Clipper
+Math Art: 149 generators are editable in the sidebar
+PT_WORK_DIR = /Users/terryjago/Library/Application Support/Blender/5.2/extensions/.user/blender_org/pterrain
+CNC Animation Objects Addon Registered
+BlenderMCP addon registered
+Reloading external rigs...
+Reloading external metarigs...
+init
+init
+CNC Animation Objects Addon Unregistered
+BlenderMCP addon unregistered
+
+Blender quit

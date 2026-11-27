@@ -1,0 +1,49 @@
+VSE-IO features unavailable: 'opentimelineio' is missing
+00:01.148  blend            | Read blend: "/Users/terryjago/Downloads/skinandboneandname/production/SkinAndBoneAndName_production.blend"
+00:01.502  render           | Rendering single frame
+00:01.503  render           | Rendering frame 6031
+00:01.503  render           | Start rendering: MV_Production, ViewLayer
+00:01.503  render           | Engine: EEVEE
+00:02.302  render           | Fra: 6031 | Rendering 1 / 64 samples
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:49:19)
+00:02.556  render           | Fra: 6031 | Rendering 25 / 64 samples
+00:02.744  render           | Fra: 6031 | Rendering 50 / 64 samples
+00:02.840  render           | Fra: 6031 | Rendering 64 / 64 samples
+00:02.908  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/pass6_6031.png'
+00:02.908  render           | Time: 00:01.40 (Saving: 00:00.05)
+00:02.921  render           | Rendering single frame
+00:02.921  render           | Rendering frame 7801
+00:02.921  render           | Start rendering: MV_Production, ViewLayer
+00:02.921  render           | Engine: EEVEE
+00:03.226  render           | Fra: 7801 | Rendering 1 / 64 samples
+00:03.433  render           | Fra: 7801 | Rendering 25 / 64 samples
+00:03.657  render           | Fra: 7801 | Rendering 50 / 64 samples
+00:03.783  render           | Fra: 7801 | Rendering 64 / 64 samples
+00:03.821  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/pass6_7801.png'
+00:03.821  render           | Time: 00:00.89 (Saving: 00:00.02)
+00:03.834  render           | Rendering single frame
+00:03.835  render           | Rendering frame 10501
+00:03.835  render           | Start rendering: MV_Production, ViewLayer
+00:03.835  render           | Engine: EEVEE
+00:04.035  render           | Fra: 10501 | Rendering 1 / 64 samples
+00:04.242  render           | Fra: 10501 | Rendering 25 / 64 samples
+00:04.471  render           | Fra: 10501 | Rendering 50 / 64 samples
+00:04.604  render           | Fra: 10501 | Rendering 64 / 64 samples
+00:04.643  render           | Saved: '/Users/terryjago/Downloads/skinandboneandname/production/renders/blockout/pass6_10501.png'
+00:04.643  render           | Time: 00:00.80 (Saving: 00:00.03)
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+Registering Tree Clipper
+Math Art: 149 generators are editable in the sidebar
+PT_WORK_DIR = /Users/terryjago/Library/Application Support/Blender/5.2/extensions/.user/blender_org/pterrain
+CNC Animation Objects Addon Registered
+BlenderMCP addon registered
+Reloading external rigs...
+Reloading external metarigs...
+init
+init
+CNC Animation Objects Addon Unregistered
+BlenderMCP addon unregistered
+
+Blender quit
