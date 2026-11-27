@@ -1,0 +1,153 @@
+{
+  "white_source": "Standing Greeting.fbx",
+  "black_source": "blackdresssooahIdle.fbx",
+  "white_armature": {
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "rotation": [
+      1.570796,
+      -0.0,
+      0.0
+    ]
+  },
+  "black_armature": {
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.01,
+      0.01,
+      0.01
+    ],
+    "rotation": [
+      1.570796,
+      -0.0,
+      0.0
+    ]
+  },
+  "white_bones": 41,
+  "black_bones": 41,
+  "name_order_identical": true,
+  "name_mismatches": [],
+  "max_rest_head_delta_m": 5.61563906,
+  "max_rest_tail_delta_m": 5.94702491,
+  "sample_bones": {
+    "mixamorig:Hips": {
+      "white_head": [
+        0.072723,
+        75.934685,
+        3.42285
+      ],
+      "black_head": [
+        0.209877,
+        72.863785,
+        4.338754
+      ],
+      "white_tail": [
+        0.072723,
+        81.788666,
+        3.42285
+      ],
+      "black_tail": [
+        0.209877,
+        78.702049,
+        4.338754
+      ]
+    },
+    "mixamorig:Spine": {
+      "white_head": [
+        0.072723,
+        80.151634,
+        3.013915
+      ],
+      "black_head": [
+        0.209877,
+        77.094757,
+        3.885037
+      ],
+      "white_tail": [
+        0.072723,
+        85.071419,
+        2.536824
+      ],
+      "black_tail": [
+        0.209877,
+        82.030899,
+        3.355701
+      ]
+    },
+    "mixamorig:Head": {
+      "white_head": [
+        0.072723,
+        100.292343,
+        1.535449
+      ],
+      "black_head": [
+        0.209877,
+        99.286758,
+        0.771592
+      ],
+      "white_tail": [
+        0.072723,
+        116.26429,
+        1.535449
+      ],
+      "black_tail": [
+        0.209877,
+        114.508713,
+        0.771592
+      ]
+    },
+    "mixamorig:LeftFoot": {
+      "white_head": [
+        9.152445,
+        6.980415,
+        1.935829
+      ],
+      "black_head": [
+        8.825809,
+        7.591881,
+        2.689651
+      ],
+      "white_tail": [
+        7.88784,
+        0.428891,
+        9.3839
+      ],
+      "black_tail": [
+        8.277999,
+        0.667684,
+        10.46846
+      ]
+    }
+  },
+  "white_mesh": {
+    "vertices": 320088,
+    "polygons": 498856,
+    "dimensions": [
+      0.32985,
+      1.15814,
+      0.31435
+    ]
+  },
+  "black_mesh": {
+    "vertices": 311937,
+    "polygons": 499224,
+    "dimensions": [
+      0.41425,
+      1.15224,
+      0.27959
+    ]
+  },
+  "decision": "compatible_same_skeleton_use_shared_action_map"
+}
